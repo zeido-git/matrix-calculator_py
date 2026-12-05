@@ -1,5 +1,7 @@
 import numpy as np
 
+#this function create the main matrix
+
 def Amatrix(line,columns):
     A = np.zeros((line,columns))
 
@@ -22,6 +24,8 @@ def Amatrix(line,columns):
 
 ###############################################################################################################################################
 
+#this function will ask the user if he want to set a main matrix (the function will be used only if there isn't any matrix created)
+
 def no_matrix():
     tmpr_action = tmpr_action = input("you dont have any matrix created\ndo you want to create one ? [Y/n]")
     while True:
@@ -33,6 +37,8 @@ def no_matrix():
             tmpr_action = input("enter a valid option [Y/n]")
 
 ################################################################################################################################################
+
+#this function will allow the user to set the dimensions of the main matrix.
 
 def setshape():
     while True:
@@ -55,6 +61,7 @@ def setshape():
 
 ###################################################################################################################################################
 
+#that the function who will create the second matrix for the matrix product and it will show the product
 
 def SetBMatrix(matrix):
     print("you will set the Matrix B for matrix product \n\n(the line of matrix B need to be the same amount as the columns of matrix A)") 

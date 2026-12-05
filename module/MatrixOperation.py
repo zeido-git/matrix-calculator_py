@@ -1,5 +1,7 @@
 import numpy as np
 
+#input validation and cleaning function (error prevention)
+
 def inputDebogger(Input,lastOption):
     while True:
         while True:
@@ -14,6 +16,9 @@ def inputDebogger(Input,lastOption):
             print("enter a valid option")
 
 ##########################################################################################################################################
+
+#this function calculate the matrix determinant and show it
+
 def See_Determinant(Matrix,det):
     if Matrix.shape[0] == Matrix.shape[1] :
         det = np.linalg.det(Matrix)
@@ -25,12 +30,16 @@ def See_Determinant(Matrix,det):
 
 ############################################################################################################################################
 
+#this function show the matrix RANK
+
 def See_MatrixRank(matrix,matrixRank):
     matrixRank = np.linalg.matrix_rank(matrix)
     print(f"rank = {matrixRank}")
 
 
 #############################################################################################################################################
+
+#this function show the matrix's INVERSE
 
 def See_MatrixInverse(matrix):
 
@@ -48,6 +57,8 @@ def See_MatrixInverse(matrix):
 
 #################################################################################################################################################
 
+#this function show the COMATRIX
+
 def See_Comatrix(matrix):
     if matrix.shape[0] == matrix.shape[1]:
         det = np.linalg.det(matrix)
@@ -63,6 +74,8 @@ def See_Comatrix(matrix):
         print("can't find comatrix (cause --> not a square matrix)")
 
 #################################################################################################################################################
+
+#this function will perform a calculation using the selected matrix and a value so this is the main loop of the function and each calculation will use a separated function based on the calcul type
 
 def ScalarOperation(matrix):                    
     MainMenuSO()                   
@@ -90,6 +103,7 @@ def ScalarOperation(matrix):
     
 # # # # # # # # # #  # #  # # # 
 
+
 def MainMenuSO():
     print("\n{-select a operation-}")
     print("|>--[1] Multiplication")
@@ -100,6 +114,8 @@ def MainMenuSO():
     print("|>--[6] Main Menu")
 
 # # # # # # # # # # #  # # #  #
+
+#it will du a multiplication and show the result
 
 def Multiplication(matrix):
     while True:
@@ -113,6 +129,8 @@ def Multiplication(matrix):
 
 
 # # # # # # # # # # #  # # #  #
+
+#it will du a divison and show the result
 
 def Dvision(matrix):
 
@@ -146,6 +164,8 @@ def Dvision(matrix):
 
 # # # # # # # # # # #  # # #  #
 
+#it will du a Addition and show the result
+
 def Addition(matrix):
     
     while True:
@@ -158,6 +178,8 @@ def Addition(matrix):
     print(f"\nmatrix + {scalar} =\n{matrix+scalar}")
 
 # # # # # # # # # # #  # # #  #
+
+#it will do a subtraction and show the result
 
 def Subtraction(matrix):
     scalar = float(input("enter a scalar: "))
@@ -175,6 +197,8 @@ def Subtraction(matrix):
         print(f"S = \n {scalar - matrix}")
 
 # # # # # # # # # # #  # # #  #
+
+#it will set a exponant to every element of the matrix and show the result
 
 def  Exponant(matrix):
     while True:
